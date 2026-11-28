@@ -1,1 +1,11 @@
-[]
+[
+  {
+  "id": "p4",
+  "nombre": "Estudio Bíblico",
+  "dias": [1, 3, 5],
+  "hora_inicio": "19:00",
+  "hora_fin": "20:00",
+  "descripcion": "Enseñanzas y estudio de la palabra.",
+  "icono": "📖"
+}
+]
