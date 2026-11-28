@@ -2,5 +2,6 @@
   "zona_horaria_origen": "America/Bogota",
   "ayuda_dias": "1=domingo, 2=lunes, 3=martes, 4=miercoles, 5=jueves, 6=viernes, 7=sabado",
   "programas": [
+   {"dias": [1, 2, 3, 4, 5, 6], "inicio": "18:00", "fin": "19:00", "nombre": "Familias de Esperanza." }
   ]
 }
