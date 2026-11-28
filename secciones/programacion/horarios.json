@@ -1,11 +1,11 @@
 [
   {
-  "id": "p4",
-  "nombre": "Estudio Bíblico",
-  "dias": [1, 3, 5],
-  "hora_inicio": "19:00",
-  "hora_fin": "20:00",
-  "descripcion": "Enseñanzas y estudio de la palabra.",
+  "id": "p1",
+  "nombre": "Familias de Esperanza.",
+  "dias": [0, 1, 2, 3, 4, 5],
+  "hora_inicio": "18:00",
+  "hora_fin": "19:00",
+  "descripcion": "Disponible en la sección TV",
   "icono": "📖"
 }
 ]
