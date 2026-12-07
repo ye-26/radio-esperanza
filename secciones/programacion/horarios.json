@@ -1,11 +1,1 @@
-[
-  {
-  "id": "p1",
-  "nombre": "Familias de Esperanza.",
-  "dias": [0, 1, 2, 3, 4, 5],
-  "hora_inicio": "18:00",
-  "hora_fin": "19:00",
-  "descripcion": "Disponible en la sección TV",
-  "icono": "📖"
-}
-]
+[]
